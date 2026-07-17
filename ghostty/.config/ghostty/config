@@ -3,16 +3,6 @@ font-size = 13
 theme = catppuccin-mocha
 background-opacity = 0.95
 window-padding-x = 8
-window-padding-y = 8font-family = JetBrains Mono
-font-size = 13
-theme = catppuccin-mocha
-background-opacity = 0.95
-window-padding-x = 8
-window-padding-y = 8font-family = JetBrains Mono
-font-size = 13
-theme = catppuccin-mocha
-background-opacity = 0.95
-window-padding-x = 8
 window-padding-y = 8
 
 keybind = super+shift+a=text:\x1b[sa
