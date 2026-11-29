@@ -1,0 +1,15 @@
+onboarding = false
+
+# Igual que tu tmux: prefix Ctrl+a, Alt+flechas sin prefix
+[keys]
+prefix = "ctrl+a"
+focus_pane_left  = ["prefix+h", "alt+left"]
+focus_pane_down  = ["prefix+j", "alt+down"]
+focus_pane_up    = ["prefix+k", "alt+up"]
+focus_pane_right = ["prefix+l", "alt+right"]
+previous_tab = ["prefix+p", "ctrl+alt+["]
+next_tab     = ["prefix+n", "ctrl+alt+]"]
+new_tab      = "prefix+c"
+split_vertical   = "prefix+v"
+split_horizontal = "prefix+minus"
+zoom = "prefix+z"
